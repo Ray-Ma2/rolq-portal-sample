@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://rolq-sample.vercel.app/sitemap.xml

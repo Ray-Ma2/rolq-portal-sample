@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[8500,["500","static/chunks/500-c99b8dfd3de17c86.js","437","static/chunks/437-2d553080169f144e.js","974","static/chunks/app/page-04d172a2ed7be1a8.js"],""]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"section-shell py-24","children":["$","div",null,{"className":"medical-card mx-auto max-w-2xl rounded-[2rem] p-10 text-center","children":[["$","p",null,{"className":"text-sm font-black text-[var(--green)]","children":"404"}],["$","h1",null,{"className":"mt-3 text-3xl font-black text-[var(--navy)]","children":"ページが見つかりません"}],["$","p",null,{"className":"mt-4 leading-8 text-[var(--muted)]","children":"URLが変更されたか、まだサンプルに実装されていないページです。"}],["$","$L2",null,{"href":"/","className":"mt-8 inline-flex rounded-full bg-[var(--green)] px-6 py-3 text-sm font-black text-white","children":"トップへ戻る"}]]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"18578aKNqH9J9i4n5QfBT"}
+5:null
